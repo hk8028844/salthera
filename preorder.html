@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-order | Salthera</title>
+<meta name="description" content="Pre-order Salthera warm salt heat bags. No payment today.">
+<meta name="theme-color" content="#F4EDE1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body class="sub">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid" id="nav">
+  <div class="wrap nav__in">
+    <a href="index.html" class="brand" aria-label="Salthera home"><span class="brand__dot"></span>Salthera</a>
+    <button class="nav__btn" id="navBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="index.html">Home</a><a href="index.html#product">Product</a><a href="index.html#how">How it works</a><a href="index.html#about">About</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact us</a>
+      <a href="preorder.html" class="btn btn--sm" aria-current="page">Pre-order</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="po-page">
+<div class="wrap">
+  <div class="head po-head">
+    <p class="pill">Coming soon</p>
+    <h1>Pre-order Salthera.</h1>
+    <p>Pick your bags and tell us where to send them. You pay nothing today. We confirm your order before delivery.</p>
+  </div>
+
+  <div class="po">
+    <div class="po__main">
+      <section id="orderWrap">
+        <h2 class="h-sm">1. Choose your bag</h2>
+        <div class="prods">
+          <article class="prod" data-id="mini" data-name="Salthera Mini" data-price="2499">
+            <div><h3>Salthera Mini</h3><p>Compact size for neck and cramps.</p><p class="amt"><s>PKR 2,999</s> PKR 2,499</p></div>
+            <div class="qty" role="group" aria-label="Quantity of Salthera Mini"><button type="button" class="minus" aria-label="Remove one">&minus;</button><output class="q" aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one">+</button></div>
+          </article>
+          <article class="prod" data-id="classic" data-name="Salthera Classic" data-price="3499">
+            <div><h3>Salthera Classic <span class="badge">Most popular</span></h3><p>Full size for back, shoulders and belly.</p><p class="amt"><s>PKR 4,299</s> PKR 3,499</p></div>
+            <div class="qty" role="group" aria-label="Quantity of Salthera Classic"><button type="button" class="minus" aria-label="Remove one">&minus;</button><output class="q" aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one">+</button></div>
+          </article>
+          <article class="prod" data-id="duo" data-name="Salthera Duo" data-price="5799">
+            <div><h3>Salthera Duo</h3><p>One Mini and one Classic, to share or gift.</p><p class="amt"><s>PKR 7,299</s> PKR 5,799</p></div>
+            <div class="qty" role="group" aria-label="Quantity of Salthera Duo"><button type="button" class="minus" aria-label="Remove one">&minus;</button><output class="q" aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one">+</button></div>
+          </article>
+        </div>
+
+        <h2 class="h-sm">2. Your details</h2>
+        <form class="form box" id="poForm" novalidate>
+          <div class="two">
+            <div><label for="fn">Full name</label><input id="fn" name="name" required autocomplete="name"></div>
+            <div><label for="ph">Mobile number</label><input id="ph" name="phone" type="tel" required autocomplete="tel" placeholder="0300 1234567" pattern="(\+92|0092|0)?3\d{2}[\- ]?\d{7}" title="A Pakistani mobile number, for example 0300 1234567"></div>
+          </div>
+          <label for="em">Email</label><input id="em" name="email" type="email" required autocomplete="email">
+          <div class="two">
+            <div><label for="ct">City</label><input id="ct" name="city" required autocomplete="address-level2"></div>
+            <div><label for="ad">Delivery address</label><input id="ad" name="address" required autocomplete="street-address"></div>
+          </div>
+          <label for="nt">Notes (optional)</label><textarea id="nt" name="notes" rows="2"></textarea>
+          <p class="fine">No payment is taken now. When Salthera is ready, we contact you to confirm your order and delivery.</p>
+          <button class="btn btn--full" type="submit">Place pre-order</button>
+          <p class="msg" id="poMsg" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="box done" id="done" hidden tabindex="-1">
+        <h2>Thank you. Your pre-order is in.</h2>
+        <p id="doneTxt"></p>
+        <pre id="doneSum"></pre>
+        <a class="btn" href="index.html">Back to home</a>
+      </section>
+    </div>
+
+    <aside class="po__side" aria-label="Order summary">
+      <div class="box sum">
+        <h2 class="h-sm">Order summary</h2>
+        <ul id="sumList" class="sumlist"><li class="empty">Your bag is empty.</li></ul>
+        <dl class="tot">
+          <div><dt>Subtotal</dt><dd id="tSub">PKR 0</dd></div>
+          <div><dt>Delivery</dt><dd id="tDel">PKR 0</dd></div>
+          <div class="grand"><dt>Total, pay later</dt><dd id="tAll">PKR 0</dd></div>
+        </dl>
+        <p class="fine" id="delNote"></p>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><a href="index.html" class="brand"><span class="brand__dot"></span>Salthera</a><p>Warm salt therapy for everyday aches.</p></div>
+    <nav aria-label="Footer"><a href="index.html#product">Product</a><a href="index.html#how">How it works</a><a href="index.html#contact">Contact us</a></nav>
+    <p class="copy">&copy; <span id="yr">2026</span> Salthera. All rights reserved.</p>
+  </div>
+</footer>
+<script src="src/js/config.js"></script>
+<script src="src/js/main.js" defer></script>
+<script src="src/js/preorder.js" defer></script>
+</body>
+</html>
