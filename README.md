@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. No build step.
 ## Publish on GitHub Pages
 1. Push this folder to a new GitHub repo.
 2. Repo **Settings > Pages > Deploy from a branch > main / (root)**.
-3. Your site goes live at `https://<username>.github.io/<repo>/`.
+3. Your site goes live at `https://hk8028844.github.io/salthera/`.
 
 ## Fill in later
 - Images: drop files in `assets/images/`, replace each `.ph` block in `index.html`.
