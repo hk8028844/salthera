@@ -59,6 +59,13 @@
     go(0); play();
   }
 
+  // Warm / cool tabs
+  const tabs = $$('.modes [role=tab]');
+  tabs.forEach((t, k) => {
+    t.addEventListener('click', () => tabs.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; $('#' + o.getAttribute('aria-controls')).hidden = !on; }));
+    t.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = tabs[(k + 1) % tabs.length]; n.focus(); n.click(); } });
+  });
+
   // Gentle parallax (uses the independent `translate` property)
   const par = $$('[data-parallax]');
   if (par.length && !reduce) {

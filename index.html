@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salthera | Warm salt therapy bags</title>
-<meta name="description" content="Salthera salt heat bags: warm in the oven, hold where it aches. Coming soon. Pre-order now.">
+<title>Salthera | Hot and cold salt therapy bags</title>
+<meta name="description" content="Salthera salt bags: warm in the oven or cool in the fridge, then hold where it aches. Coming soon. Pre-order now.">
 <meta name="theme-color" content="#F4EDE1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@
 <section class="car" id="home" aria-roledescription="carousel" aria-label="Featured">
 <div class="car__track">
   <article class="slide on" style="--bg:#E9DFCC;--pos:center" aria-roledescription="slide" aria-label="1 of 4">
-    <div class="slide__txt"><p class="pill">Coming soon</p><h1 class="t">Warmth that goes where it hurts.</h1><p class="lead">Salthera is a heat bag filled with natural salt. Warm it in the oven, rest it on sore muscles, and let the heat do the work.</p>
+    <div class="slide__txt"><p class="pill">Coming soon</p><h1 class="t">Warmth that goes where it hurts.</h1><p class="lead">Salthera is a salt bag for hot or cold comfort. Warm it in the oven or cool it in the fridge, rest it where it aches, and let it do the work.</p>
       <div class="hero__cta"><a class="btn" href="preorder.html">Pre-order Salthera</a><a class="btn btn--ghost" href="#how">See how it works</a></div></div>
     <figure class="slide__img"><img src="assets/images/hero-pillows.jpg" alt="Two Salthera salt heat bags resting in warm light"></figure>
   </article>
@@ -57,11 +57,12 @@
 <section class="sec" id="product">
   <div class="wrap">
     <div class="head reveal"><h2>Meet Salthera.</h2>
-      <p>A soft fabric bag filled with natural salt. It holds heat longer than a plain hot water bottle, and it moulds to your neck, back or knee.</p></div>
-    <div class="grid3">
+      <p>A soft fabric bag filled with natural salt. Warm it for comfort or chill it for a cooling rest, and it moulds to your neck, back or knee.</p></div>
+    <div class="grid3 grid4">
+      <article class="card reveal"><h3>Hot or cold</h3><p>Warm it in the oven or chill it in the refrigerator. One bag, two kinds of comfort.</p></article>
       <article class="card reveal"><h3>Holds heat</h3><p>Salt stores warmth and gives it back slowly, so one warm-up covers a long rest.</p></article>
       <article class="card reveal"><h3>Moulds to you</h3><p>The filling shifts with your body, so the heat sits flat on the sore spot.</p></article>
-      <article class="card reveal"><h3>No water, no leaks</h3><p>No kettle and no hot water. Warm it in an oven and use it as it is.</p></article>
+      <article class="card reveal"><h3>No water, no leaks</h3><p>No kettle and no hot water. Warm it in the oven or chill it in the fridge and use it as it is.</p></article>
     </div>
     <div class="grid3 gallery">
       <figure class="media reveal"><img src="assets/images/lifestyle.jpg" alt="Woman resting with a warm heat bag" loading="lazy" style="object-position:center 35%"></figure>
@@ -73,11 +74,20 @@
 
 <section class="sec sec--dark" id="how">
   <div class="wrap">
-    <div class="head reveal"><h2>Three steps. That is all.</h2><p>Follow the care card that ships with your bag for exact oven temperature and timing.</p></div>
-    <ol class="steps">
-      <li class="reveal"><b>1</b><h3>Warm it</h3><p>Place the bag in a preheated oven for the time on the care card.</p></li>
-      <li class="reveal"><b>2</b><h3>Check it</h3><p>Take it out with oven gloves and test the heat on your wrist first.</p></li>
-      <li class="reveal"><b>3</b><h3>Rest it</h3><p>Lay it over your neck, shoulders, back or belly and relax until it cools.</p></li>
+    <div class="head reveal"><h2>Three steps. That is all.</h2><p>Follow the care card that ships with your bag for exact oven and refrigerator timing.</p></div>
+    <div class="modes reveal" role="tablist" aria-label="Warm or cool">
+      <button type="button" role="tab" id="tabWarm" aria-selected="true" aria-controls="stWarm">Warm it</button>
+      <button type="button" role="tab" id="tabCool" aria-selected="false" aria-controls="stCool" tabindex="-1">Cool it</button>
+    </div>
+    <ol class="steps" id="stWarm" role="tabpanel" aria-labelledby="tabWarm">
+      <li><b>1</b><h3>Warm it</h3><p>Place the bag in a preheated oven for the time on the care card.</p></li>
+      <li><b>2</b><h3>Check it</h3><p>Take it out with oven gloves and test the heat on your wrist first.</p></li>
+      <li><b>3</b><h3>Rest it</h3><p>Lay it over your neck, shoulders, back or belly and relax until it cools.</p></li>
+    </ol>
+    <ol class="steps" id="stCool" role="tabpanel" aria-labelledby="tabCool" hidden>
+      <li><b>1</b><h3>Chill it</h3><p>Place the bag in the refrigerator for the time on the care card.</p></li>
+      <li><b>2</b><h3>Check it</h3><p>Test it on your wrist first. If it feels too cold on bare skin, put a thin cloth between.</p></li>
+      <li><b>3</b><h3>Rest it</h3><p>Lay it over the sore spot and relax until it warms up.</p></li>
     </ol>
     <!-- EXPLAINER VIDEO: replace .video with <video controls poster="assets/images/poster.jpg"><source src="assets/video/explainer.mp4" type="video/mp4"></video> or a YouTube iframe. -->
     <div class="video reveal" role="img" aria-label="Explainer video placeholder"><div class="play" aria-hidden="true"></div><span>Explainer video goes here</span></div>
@@ -101,7 +111,7 @@
       <figure class="media"><img src="assets/images/hero-pillows.jpg" alt="Salthera salt heat bags" loading="lazy"></figure>
       <div class="offer__txt">
         <h3>Salthera Salt Heat Bag</h3>
-        <p>Natural salt in soft fabric. Warm it in the oven and rest it where it aches.</p>
+        <p>Natural salt in soft fabric. Warm it in the oven or cool it in the fridge, then rest it where it aches.</p>
         <p class="amt">PKR 1,000</p>
         <a class="btn btn--full" href="preorder.html">Pre-order now</a>
         <p class="fine">Delivery PKR 250, free above PKR 5,000.</p>
@@ -114,8 +124,8 @@
   <div class="wrap narrow">
     <div class="head reveal"><h2>Questions, answered.</h2></div>
     <div class="faq reveal">
-      <details><summary>How do I heat it?</summary><p>Warm it in an oven as shown on the care card. Always check the temperature on your wrist before use.</p></details>
-      <details><summary>How long does the heat last?</summary><p>[Add tested duration here after product trials.]</p></details>
+      <details><summary>How do I heat or cool it?</summary><p>Warm it in the oven or chill it in the refrigerator, as shown on the care card. Always check the temperature on your wrist before use.</p></details>
+      <details><summary>How long do the heat and cold last?</summary><p>[Add tested duration here after product trials.]</p></details>
       <details><summary>Do I pay when I pre-order?</summary><p>No. You pay nothing today. We confirm your order before delivery.</p></details>
       <details><summary>Do you deliver across Pakistan?</summary><p>[Add delivery cities here.]</p></details>
     </div>
