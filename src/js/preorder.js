@@ -37,7 +37,7 @@
     r.set = set;
   });
   const want = new URLSearchParams(location.search).get('p');
-  (rows.find(r => r.dataset.id === want) || rows[1]).set(1);
+  (rows.find(r => r.dataset.id === want) || rows[0]).set(1);
 
   const form = $('#poForm'), msg = $('#poMsg');
   form.addEventListener('submit', async e => {
